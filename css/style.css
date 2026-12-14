@@ -637,7 +637,7 @@ body[data-page="mtc"] main {
   padding: clamp(8px, 1.8vh, 16px);
   text-align: center;
 }
-.profile h2 { margin: 2px 0 0; font-size: 1.02rem; overflow-wrap: anywhere; }
+.profile h2 { align-self: center; margin: 2px 0 0; font-size: 1.02rem; overflow-wrap: anywhere; text-wrap: balance; }
 .profile-role { margin: 0; color: var(--clay); font-size: 0.82rem; font-weight: 600; }
 .profile .placeholder { color: var(--muted); font-style: italic; font-weight: 500; }
 

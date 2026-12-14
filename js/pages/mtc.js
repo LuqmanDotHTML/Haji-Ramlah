@@ -16,7 +16,15 @@ const CREW = [
   },
   { name: 'Asyraaf', fullName: '', role: '', photo: '', github: '', linkedin: '', portfolio: '' },
   { name: 'Bazli', fullName: '', role: '', photo: '', github: '', linkedin: '', portfolio: '' },
-  { name: 'Syed Imran', fullName: '', role: '', photo: '', github: '', linkedin: '', portfolio: '' }
+  {
+    name: 'Syed Aiman',
+    fullName: 'Syed Aiman Aqil Bin Syed Azhar',
+    role: 'System Designer',
+    photo: '',
+    github: 'https://github.com/AimanAqil2',
+    linkedin: 'https://www.linkedin.com/in/syed-aiman-aqil-603b83406/',
+    portfolio: 'https://syedaqil.pages.dev/'
+  }
 ];
 
 const PERSON_ICON = `
