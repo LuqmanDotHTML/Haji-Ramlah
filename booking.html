@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Book a Table | Haji Ramlah</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="stylesheet" href="css/style.css" />
   <script defer src="js/db.js"></script>
   <script defer src="js/app.js"></script>
@@ -51,7 +52,7 @@
         <form id="bookingForm" class="card">
           <h2>2. Your details</h2>
           <div class="form-grid">
-            <label class="field">Full name<input id="customerName" class="input" type="text" autocomplete="name" placeholder="Example: Luqman" required /></label>
+            <label class="field">Full name<input id="customerName" class="input" type="text" autocomplete="name" placeholder="Example: Ahmad" required /></label>
             <label class="field">Phone number<input id="customerPhone" class="input" type="tel" autocomplete="tel" placeholder="Example: 0123456789" required /></label>
             <label class="field">Email<input id="customerEmail" class="input" type="email" autocomplete="email" placeholder="example@email.com" required /></label>
             <label class="field">Seating preference
@@ -65,7 +66,7 @@
               <span class="hint">Depends on availability when you arrive.</span>
             </label>
             <label class="check full"><input id="hasStudentId" type="checkbox" /> I have a Student ID (10% off)</label>
-            <label id="studentIdWrap" class="field full hidden">Student ID<input id="studentId" class="input" type="text" placeholder="Example: 2024432204" /></label>
+            <label id="studentIdWrap" class="field full hidden">Student ID<input id="studentId" class="input" type="text" placeholder="Example: 2023123456" /></label>
             <div id="studentNote" class="note full hidden"></div>
             <label class="field full">Special request<textarea id="specialRequest" class="input" placeholder="Baby chair, near window, allergy notes..."></textarea></label>
           </div>

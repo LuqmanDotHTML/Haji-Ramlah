@@ -334,6 +334,7 @@ function renderLayout() {
     <div class="footer-inner">
       <span>© 2026 Haji Ramlah Table Booking System · Prototype for ISP250/ITS332</span>
       <nav>
+        <a class="btn btn-soft btn-sm" href="mtc.html">Meet the crew</a>
         <a href="faq.html">FAQ</a>
         <a href="system.html">System demo</a>
         <a href="${session?.role === 'admin' ? 'admin.html' : 'admin-login.html'}">Admin</a>

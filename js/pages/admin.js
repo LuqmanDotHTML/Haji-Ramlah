@@ -162,11 +162,11 @@
         <title>Receipt ${esc(order.id)}</title>
         <style>
           body { font-family: 'Segoe UI', Arial, sans-serif; padding: 32px; color: #2e3a35; }
-          h1 { margin: 0; font-family: Georgia, serif; color: #3c6351; }
+          h1 { margin: 0; font-family: Georgia, serif; color: #2b638f; }
           table { width: 100%; border-collapse: collapse; margin: 18px 0; }
           td { padding: 8px 0; border-bottom: 1px solid #ebe5da; }
           .total td { font-size: 1.2rem; font-weight: 700; border: 0; }
-          button { padding: 8px 16px; border: 0; border-radius: 8px; background: #4f7d68; color: #fff; cursor: pointer; }
+          button { padding: 8px 16px; border: 0; border-radius: 8px; background: #a9d5f6; color: #1c3a55; cursor: pointer; }
           @media print { button { display: none; } }
         </style>
       </head>
