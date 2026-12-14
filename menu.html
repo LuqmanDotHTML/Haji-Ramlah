@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | Haji Ramlah</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/db.js"></script>
+  <script defer src="js/app.js"></script>
+  <script defer src="js/pages/menu.js"></script>
+</head>
+<body data-page="menu">
+  <header class="site-header" id="siteHeader"></header>
+
+  <main>
+    <div class="page-head">
+      <div>
+        <p class="eyebrow">Menu</p>
+        <h1>Our bistro and mamak menu</h1>
+        <p>Browse what is cooking, then order online or book a table.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="order.html">Order online</a>
+        <a class="btn btn-outline" href="booking.html">Book a table</a>
+      </div>
+    </div>
+
+    <section id="adminMenuManager" class="card hidden" style="margin-bottom: 18px">
+      <details class="fold">
+        <summary>Admin: add a new menu item</summary>
+        <form id="addMenuForm">
+          <div class="form-grid">
+            <label class="field">Food name<input id="newMenuName" class="input" type="text" placeholder="Example: Roti Banjir Special" required /></label>
+            <label class="field">Category
+              <select id="newMenuCategory" class="input" required><option value="">Choose category</option></select>
+            </label>
+            <label class="field">Price (RM)<input id="newMenuPrice" class="input" type="number" min="0.50" step="0.10" placeholder="Example: 4.50" required /></label>
+            <label class="field">Emoji (optional)<input id="newMenuEmoji" class="input" type="text" maxlength="4" placeholder="Example: 🍛" /></label>
+            <label class="field full">Description<textarea id="newMenuDesc" class="input" placeholder="A short description of the dish" required></textarea></label>
+            <label class="check full"><input id="newMenuAvailable" type="checkbox" checked /> Available for online order</label>
+          </div>
+          <div class="form-actions"><button class="btn btn-primary" type="submit">Add menu item</button></div>
+        </form>
+      </details>
+    </section>
+
+    <div class="toolbar">
+      <label class="field grow">Search the menu
+        <input id="menuSearch" class="input" type="search" placeholder="Search roti, nasi, teh ais..." />
+      </label>
+    </div>
+    <div class="chips" id="menuCategories"></div>
+
+    <section id="menuList" class="grid grid-cards" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+</body>
+</html>

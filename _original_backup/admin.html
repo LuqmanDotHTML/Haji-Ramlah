@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | Haji Ramlah</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="admin">
+  <header class="site-header">
+    <a class="brand" href="index.html">Haji Ramlah</a>
+    <button class="burger" type="button" aria-label="Open menu">☰</button>
+    <nav class="nav-links"><a href="home.html">Home</a><a href="menu.html">Menu Preview</a><a href="order.html">Online Order</a><a href="booking.html">Booking</a><a href="my-bookings.html">My Bookings</a><a href="faq.html">FAQ</a><a href="admin.html" class="active">Dashboard</a></nav>
+  </header>
+  <nav class="mobile-nav"><a href="home.html">Home</a><a href="menu.html">Menu Preview</a><a href="order.html">Online Order</a><a href="booking.html">Booking</a><a href="my-bookings.html">My Bookings</a><a href="faq.html">FAQ</a><a href="admin.html">Dashboard</a></nav>
+
+  <main class="page-shell admin-shell">
+    <section class="admin-hero">
+      <div>
+        <p class="eyebrow">Admin Dashboard</p>
+        <h1>Database-style control center.</h1>
+        <p>Search/list bookings, update status, delete records, generate graph, export CSV, and print/PDF the report.</p>
+      </div>
+      <button id="logoutBtn" class="btn btn-outline" type="button">Logout</button>
+    </section>
+
+    <section class="stat-grid">
+      <article class="stat-card glass-panel"><span>Total Bookings</span><strong id="statTotal">0</strong></article>
+      <article class="stat-card glass-panel"><span>Pending</span><strong id="statPending">0</strong></article>
+      <article class="stat-card glass-panel"><span>Confirmed</span><strong id="statConfirmed">0</strong></article>
+      <article class="stat-card glass-panel"><span>Booking Revenue</span><strong id="statBookingRevenue">RM0</strong></article>
+      <article class="stat-card glass-panel"><span>Estimated Revenue</span><strong id="statRevenue">RM0</strong></article>
+      <article class="stat-card glass-panel"><span>Online Orders</span><strong id="statOrders">0</strong></article>
+      <article class="stat-card glass-panel"><span>Order Revenue</span><strong id="statOrderRevenue">RM0</strong></article>
+    </section>
+
+    <section class="admin-grid">
+      <div class="glass-panel graph-panel">
+        <h2>Graph: Bookings by Status</h2>
+        <canvas id="bookingChart" width="520" height="260" aria-label="Booking status chart"></canvas>
+      </div>
+      <div class="glass-panel graph-panel">
+        <h2>Graph: Weekly Revenue This Week</h2>
+        <canvas id="weeklyRevenueChart" width="520" height="260" aria-label="Weekly revenue chart"></canvas>
+      </div>
+      <div class="glass-panel database-panel">
+        <h2>Database Concept</h2>
+        <ul class="db-list">
+          <li><strong>Bookings</strong> → bookingID, customerID, slotID, seatingPreference, guestCount</li>
+          <li><strong>Customers</strong> → name, phone, email</li>
+          <li><strong>TimeSlots</strong> → time, type, capacity</li>
+          <li><strong>MenuItems</strong> → itemID, category, price</li>
+          <li><strong>Orders</strong> → orderID, customer details, item list, discount, payment status</li>
+        </ul>
+        <a class="btn btn-ghost" href="system.html">View System Checklist</a>
+      </div>
+    </section>
+
+    <section class="toolbar glass-panel">
+      <label class="wide">Search/List Bookings
+        <input id="adminSearch" class="input" type="search" placeholder="Search ID, customer, phone, status..." />
+      </label>
+      <label>Status
+        <select id="adminStatusFilter" class="input"><option value="all">All Status</option><option value="Pending">Pending</option><option value="Confirmed">Confirmed</option><option value="Cancelled">Cancelled</option><option value="Completed">Completed</option></select>
+      </label>
+      <button id="exportCsvBtn" class="btn btn-outline" type="button">Export CSV</button>
+      <button id="printReportBtn" class="btn btn-primary" type="button">Print / PDF</button>
+    </section>
+
+    <section class="table-wrap glass-panel">
+      <table class="admin-table">
+        <thead><tr><th>ID</th><th>Customer</th><th>Date</th><th>Time</th><th>Guests</th><th>Total</th><th>Status</th><th>Action</th></tr></thead>
+        <tbody id="adminBookingTable"></tbody>
+      </table>
+    </section>
+
+    <section class="table-wrap glass-panel">
+      <div class="table-section-head">
+        <div>
+          <h2>Online Food Orders</h2>
+          <p class="muted">Orders from the Online Order page. Admin can update order status, print customer receipts, or delete records from the local database and Firebase if synced.</p>
+        </div>
+      </div>
+      <table class="admin-table">
+        <thead><tr><th>Order ID</th><th>Customer</th><th>Items</th><th>Method</th><th>Payment</th><th>Total</th><th>Status</th><th>Action</th></tr></thead>
+        <tbody id="adminOrderTable"></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

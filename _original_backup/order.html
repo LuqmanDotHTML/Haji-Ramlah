@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Food Order | Haji Ramlah</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="order">
+  <header class="site-header">
+    <a class="brand" href="index.html">Haji Ramlah</a>
+    <button class="burger" type="button" aria-label="Open menu">☰</button>
+    <nav class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="menu.html">Menu Preview</a>
+      <a href="order.html" class="active">Online Order</a>
+      <a href="booking.html">Booking</a>
+      <a href="my-bookings.html">My Bookings</a>
+      <a href="faq.html">FAQ</a>
+      <a href="admin-login.html">Admin</a>
+    </nav>
+  </header>
+  <nav class="mobile-nav">
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu Preview</a>
+    <a href="order.html">Online Order</a>
+    <a href="booking.html">Booking</a>
+    <a href="my-bookings.html">My Bookings</a>
+    <a href="faq.html">FAQ</a>
+    <a href="admin-login.html">Admin</a>
+  </nav>
+
+  <main class="page-shell">
+    <a class="back-button" href="home.html">← Back</a>
+
+    <section class="page-hero compact-hero">
+      <p class="eyebrow">Online food order</p>
+      <h1>Order mamak favourites online.</h1>
+      <p>Select food, review your cart, apply student discount if you have a valid Student ID, then make a demo online payment. Orders are saved locally and synced to Firebase Firestore when available.</p>
+    </section>
+
+    <section class="toolbar glass-panel">
+      <label>
+        Search food
+        <input id="orderSearch" class="input" type="search" placeholder="Search roti, nasi, drinks..." />
+      </label>
+      <label>
+        Category
+        <select id="orderCategory" class="input">
+          <option value="all">All Categories</option>
+          <option value="Roti">Roti</option>
+          <option value="Rice">Rice</option>
+          <option value="Noodles">Noodles</option>
+          <option value="Set Meal">Set Meal</option>
+          <option value="Soup">Soup</option>
+          <option value="Western">Western</option>
+          <option value="Snacks">Snacks</option>
+          <option value="Dessert">Dessert</option>
+          <option value="Drinks">Drinks</option>
+        </select>
+      </label>
+      <a class="btn btn-outline" href="menu.html">View Full Menu</a>
+    </section>
+
+    <section class="order-layout">
+      <div>
+        <div id="orderMenuList" class="order-menu-grid" aria-live="polite"></div>
+      </div>
+
+      <aside class="order-cart glass-panel">
+        <h2>Your Order</h2>
+        <p class="muted">Add food items, then fill in customer details below. Student ID gives 10% discount before service fee.</p>
+        <div id="orderCartList" class="cart-list"></div>
+
+        <div class="calc-lines order-calc">
+          <div class="calc-line"><span>Subtotal</span><strong id="orderSubtotal">RM0.00</strong></div>
+          <div class="calc-line"><span>Student discount</span><strong id="orderDiscount">−RM0.00</strong></div>
+          <div class="calc-line"><span>Service fee 3%</span><strong id="orderServiceFee">RM0.00</strong></div>
+          <div class="calc-line"><span>Delivery fee</span><strong id="orderDeliveryFee">RM0.00</strong></div>
+        </div>
+        <div class="calc-total"><span>Total to Pay</span><strong id="orderTotal">RM0.00</strong></div>
+
+        <form id="onlineOrderForm" class="order-form">
+          <div class="form-grid single">
+            <label>Full Name<input id="orderCustomerName" class="input" type="text" placeholder="Example: Luqman" required /></label>
+            <label>Phone Number<input id="orderCustomerPhone" class="input" type="tel" placeholder="Example: 0123456789" required /></label>
+            <label>Email<input id="orderCustomerEmail" class="input" type="email" placeholder="example@email.com" required /></label>
+            <label>Order Method
+              <select id="orderMethod" class="input">
+                <option value="Pickup">Pickup at Bistro</option>
+                <option value="Delivery">Delivery Demo (+RM2)</option>
+              </select>
+            </label>
+            <label class="student-check"><input id="orderHasStudentId" type="checkbox" /> I have a Student ID for 10% discount</label>
+            <label id="orderStudentIdWrap" class="hidden">Student ID<input id="orderStudentId" class="input" type="text" placeholder="Example: 2024432204" /></label>
+            <label>Order Notes<textarea id="orderNotes" class="input" rows="3" placeholder="Less spicy, no onion, extra sambal..."></textarea></label>
+          </div>
+          <button class="btn btn-primary full-btn" type="submit">Proceed to Payment</button>
+          <p class="form-hint">Payment is a safe demo flow for prototype presentation. Real toyyibPay can be added later using backend PHP.</p>
+        </form>
+      </aside>
+    </section>
+
+    <section id="orderConfirmationPanel" class="confirmation-panel glass-panel hidden"></section>
+  </main>
+</body>
+</html>

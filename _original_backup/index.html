@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome | Haji Ramlah</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="welcome">
+  <main class="welcome-page">
+    <div class="welcome-bg-icon welcome-bg-icon-1">🍛</div>
+    <div class="welcome-bg-icon welcome-bg-icon-2">🧋</div>
+    <div class="welcome-bg-icon welcome-bg-icon-3">🍜</div>
+
+    <section class="welcome-card glass-panel">
+      <p class="eyebrow">Welcome to</p>
+      <h1>Haji Ramlah</h1>
+      <p class="welcome-subtitle">
+        Order food as a guest or create an account to save your details, apply student discount faster,
+        and manage your booking/order history.
+      </p>
+
+      <div class="welcome-choice-grid">
+        <a class="welcome-choice primary-choice" href="order.html?guest=true">
+          <span class="choice-icon">🛒</span>
+          <strong>Order as Guest</strong>
+          <small>Continue without an account. You can still enter your Student ID for discount during checkout.</small>
+        </a>
+
+        <a class="welcome-choice account-choice" href="register.html">
+          <span class="choice-icon">👤</span>
+          <strong>Create an Account</strong>
+          <small>Register once, then your name, phone, email and Student ID can auto-fill later.</small>
+        </a>
+      </div>
+
+      <div class="welcome-secondary-actions">
+        <a class="btn btn-outline" href="login.html">Already have an account? Login</a>
+        <a class="btn btn-ghost" href="home.html">View Website First</a>
+      </div>
+
+      <p class="welcome-note">
+        Admin users can login from the login page using the admin credentials. The Admin button only appears after admin login.
+      </p>
+    </section>
+  </main>
+</body>
+</html>

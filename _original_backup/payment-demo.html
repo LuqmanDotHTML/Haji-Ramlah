@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo Payment | Haji Ramlah</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="payment">
+  <header class="site-header">
+    <a class="brand" href="index.html">Haji Ramlah</a>
+    <button class="burger" type="button" aria-label="Open menu">☰</button>
+    <nav class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="menu.html">Menu Preview</a>
+      <a href="order.html">Online Order</a>
+      <a href="booking.html">Booking</a>
+      <a href="my-bookings.html">My Bookings</a>
+      <a href="faq.html">FAQ</a>
+      <a href="admin-login.html">Admin</a>
+    </nav>
+  </header>
+  <nav class="mobile-nav">
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu Preview</a>
+    <a href="order.html">Online Order</a>
+    <a href="booking.html">Booking</a>
+    <a href="my-bookings.html">My Bookings</a>
+    <a href="faq.html">FAQ</a>
+    <a href="admin-login.html">Admin</a>
+  </nav>
+
+  <main class="page-shell payment-shell">
+    <a class="back-button" href="home.html">← Back</a>
+
+    <section class="page-hero compact-hero">
+      <p class="eyebrow">Demo payment gateway</p>
+      <h1>Complete your demo payment.</h1>
+      <p>This page simulates an online payment flow for prototype presentation only. No real money will be charged.</p>
+    </section>
+
+    <section id="paymentDemoPanel" class="payment-demo-grid" aria-live="polite">
+      <div class="glass-panel payment-loading-card">
+        <h2>Loading payment details...</h2>
+        <p class="muted">Please wait while the system checks your booking or order record.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

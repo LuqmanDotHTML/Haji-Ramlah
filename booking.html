@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Table | Haji Ramlah</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/db.js"></script>
+  <script defer src="js/app.js"></script>
+  <script defer src="js/pages/booking.js"></script>
+</head>
+<body data-page="booking">
+  <header class="site-header" id="siteHeader"></header>
+
+  <main>
+    <div class="page-head">
+      <div>
+        <p class="eyebrow">Book a table</p>
+        <h1>Choose your time</h1>
+        <p>Pick a slot, fill in your details and the estimate is worked out for you.</p>
+      </div>
+      <a class="btn btn-outline" href="my-bookings.html">My bookings</a>
+    </div>
+
+    <section id="confirmationPanel" class="card hidden" style="margin-bottom: 20px" aria-live="polite"></section>
+
+    <div class="split">
+      <div class="stack">
+        <section class="card">
+          <h2>1. Date and time</h2>
+          <div class="form-grid three">
+            <label class="field">Guests
+              <select id="guestCount" class="input">
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6">6 guests</option>
+                <option value="7">7 guests</option>
+                <option value="8">8 guests</option>
+              </select>
+            </label>
+            <label class="field">Date<input id="bookingDate" class="input" type="date" /></label>
+            <label class="field">Show times from<select id="timeFilter" class="input"></select></label>
+          </div>
+          <div id="slotList" aria-live="polite"></div>
+          <p class="hint" style="margin-top: 16px">Online booking runs from 7AM to 8PM. We close at 12AM, but online booking stops earlier to avoid late bookings and long hours for our staff. For 9 guests or more, please contact us directly.</p>
+        </section>
+
+        <form id="bookingForm" class="card">
+          <h2>2. Your details</h2>
+          <div class="form-grid">
+            <label class="field">Full name<input id="customerName" class="input" type="text" autocomplete="name" placeholder="Example: Luqman" required /></label>
+            <label class="field">Phone number<input id="customerPhone" class="input" type="tel" autocomplete="tel" placeholder="Example: 0123456789" required /></label>
+            <label class="field">Email<input id="customerEmail" class="input" type="email" autocomplete="email" placeholder="example@email.com" required /></label>
+            <label class="field">Seating preference
+              <select id="tableType" class="input">
+                <option>Any Available Seat</option>
+                <option>Indoor Seating</option>
+                <option>Outdoor Seating</option>
+                <option>Near Window</option>
+                <option>Family Area</option>
+              </select>
+              <span class="hint">Depends on availability when you arrive.</span>
+            </label>
+            <label class="check full"><input id="hasStudentId" type="checkbox" /> I have a Student ID (10% off)</label>
+            <label id="studentIdWrap" class="field full hidden">Student ID<input id="studentId" class="input" type="text" placeholder="Example: 2024432204" /></label>
+            <div id="studentNote" class="note full hidden"></div>
+            <label class="field full">Special request<textarea id="specialRequest" class="input" placeholder="Baby chair, near window, allergy notes..."></textarea></label>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Book this table</button>
+            <span class="hint">You can check everything before it is saved.</span>
+          </div>
+        </form>
+      </div>
+
+      <aside class="card sticky">
+        <h2>Booking summary</h2>
+        <p id="selectedSlotText" class="note">No time selected yet.</p>
+        <div id="calculationBox" class="lines"></div>
+        <div class="total"><span>Estimated total</span><strong id="calcTotal">RM0.00</strong></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+</body>
+</html>

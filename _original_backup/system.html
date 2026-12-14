@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>System Checklist | Haji Ramlah</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="system">
+  <header class="site-header">
+    <a class="brand" href="index.html">Haji Ramlah</a>
+    <button class="burger" type="button" aria-label="Open menu">☰</button>
+    <nav class="nav-links"><a href="home.html">Home</a><a href="menu.html">Menu Preview</a><a href="order.html">Online Order</a><a href="booking.html">Booking</a><a href="my-bookings.html">My Bookings</a><a href="faq.html">FAQ</a><a href="admin-login.html">Admin</a></nav>
+  </header>
+  <nav class="mobile-nav"><a href="home.html">Home</a><a href="menu.html">Menu Preview</a><a href="order.html">Online Order</a><a href="booking.html">Booking</a><a href="my-bookings.html">My Bookings</a><a href="faq.html">FAQ</a><a href="admin-login.html">Admin</a></nav>
+
+  <main class="page-shell">
+    <a class="back-button" href="home.html">← Back</a>
+    <section class="page-hero compact-hero">
+      <p class="eyebrow">System Rubric</p>
+      <h1>Presenter checklist page.</h1>
+      <p>This page helps you explain how the website meets the System evaluation items.</p>
+    </section>
+
+    <section class="rubric-grid">
+      <article class="rubric-card glass-panel"><h3>1. Interface Standard</h3><p>All pages use the same navbar, button style, black/yellow colour scheme, rounded cards and consistent spacing.</p></article>
+      <article class="rubric-card glass-panel"><h3>2. Insert Function</h3><p>The Booking page inserts table booking records and the Online Order page inserts food order records with generated IDs, localStorage backup and Firebase Firestore sync.</p></article>
+      <article class="rubric-card glass-panel"><h3>3. Update / Delete</h3><p>The My Bookings page updates guest count/request notes and cancels bookings. Admin can update status or delete records.</p></article>
+      <article class="rubric-card glass-panel"><h3>4. Search / List</h3><p>Menu preview, online ordering, booking management and admin pages provide search, filtering and clear listing of records.</p></article>
+      <article class="rubric-card glass-panel"><h3>5. Email / Graph / PDF</h3><p>Bookings generate email draft links, admin dashboard draws a canvas graph, and print mode can save report as PDF.</p></article>
+      <article class="rubric-card glass-panel"><h3>6. Security</h3><p>Admin login uses SHA-256 password hash checking, session storage, validation and error messages.</p></article>
+      <article class="rubric-card glass-panel"><h3>7. Database Concept</h3><p>The prototype uses localStorage backup and Firebase Firestore collections such as bookings and orders, with database-style IDs, customer details, item lists, payment status and relationships.</p></article>
+      <article class="rubric-card glass-panel"><h3>8. Calculation</h3><p>The booking page calculates table booking estimate, while the order page calculates cart subtotal, student discount, service fee, delivery fee and total payment automatically.</p></article>
+    </section>
+
+    <section class="glass-panel calculation-explain">
+      <h2>Calculation Formula</h2>
+      <p><strong>Booking total = Deposit − Student Discount + Service Fee</strong></p>
+      <p>Booking deposit = Guests × RM1.00. Service fee = 3% after discount. Online order total = Cart subtotal − Student Discount + Service Fee + Delivery Fee.</p>
+      <div class="hero-actions mini-actions"><a class="btn btn-primary" href="booking.html">Try Booking Calculation</a><a class="btn btn-outline" href="order.html">Try Online Order Calculation</a></div>
+    </section>
+  <section class="rubric-card glass-panel"><h2>Firebase sync</h2><p>When users insert bookings or online food orders, the system saves locally and attempts to sync to Firebase Firestore. Admin deletion removes local records and also attempts to delete the matching Firebase document ID for synced records.</p></section>
+  </main>
+</body>
+</html>

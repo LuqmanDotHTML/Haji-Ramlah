@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Online | Haji Ramlah</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/db.js"></script>
+  <script defer src="js/app.js"></script>
+  <script defer src="js/pages/order.js"></script>
+</head>
+<body data-page="order">
+  <header class="site-header" id="siteHeader"></header>
+
+  <main>
+    <div class="page-head">
+      <div>
+        <p class="eyebrow">Order online</p>
+        <h1>Order your mamak favourites</h1>
+        <p>Add food to your cart, fill in your details, then continue to the demo payment.</p>
+      </div>
+      <a class="btn btn-outline" href="menu.html">View full menu</a>
+    </div>
+
+    <div class="split">
+      <div class="stack">
+        <section>
+          <div class="toolbar">
+            <label class="field grow">Search food
+              <input id="orderSearch" class="input" type="search" placeholder="Search roti, nasi, drinks..." />
+            </label>
+          </div>
+          <div class="chips" id="orderCategories"></div>
+          <div id="orderMenuList" class="grid order-menu" aria-live="polite"></div>
+        </section>
+
+        <form id="onlineOrderForm" class="card">
+          <h2>Your details</h2>
+          <div class="form-grid">
+            <label class="field">Full name<input id="orderCustomerName" class="input" type="text" autocomplete="name" placeholder="Example: Luqman" required /></label>
+            <label class="field">Phone number<input id="orderCustomerPhone" class="input" type="tel" autocomplete="tel" placeholder="Example: 0123456789" required /></label>
+            <label class="field">Email<input id="orderCustomerEmail" class="input" type="email" autocomplete="email" placeholder="example@email.com" required /></label>
+            <label class="field">Order method
+              <select id="orderMethod" class="input">
+                <option value="Pickup">Pickup at bistro</option>
+                <option value="Delivery">Delivery demo (+RM2)</option>
+              </select>
+            </label>
+            <label class="check full"><input id="orderHasStudentId" type="checkbox" /> I have a Student ID (10% off)</label>
+            <label id="orderStudentIdWrap" class="field full hidden">Student ID<input id="orderStudentId" class="input" type="text" placeholder="Example: 2024432204" /></label>
+            <div id="orderStudentNote" class="note full hidden"></div>
+            <label class="field full">Order notes<textarea id="orderNotes" class="input" placeholder="Less spicy, no onion, extra sambal..."></textarea></label>
+          </div>
+        </form>
+      </div>
+
+      <aside class="card sticky">
+        <h2>Your order</h2>
+        <div id="orderCartList" class="cart"></div>
+
+        <div class="lines">
+          <div class="line"><span>Subtotal</span><strong id="orderSubtotal">RM0.00</strong></div>
+          <div class="line"><span>Student discount</span><strong id="orderDiscount">−RM0.00</strong></div>
+          <div class="line"><span>Service fee 3%</span><strong id="orderServiceFee">RM0.00</strong></div>
+          <div class="line"><span>Delivery fee</span><strong id="orderDeliveryFee">RM0.00</strong></div>
+        </div>
+        <div class="total"><span>Total to pay</span><strong id="orderTotal">RM0.00</strong></div>
+        <div class="form-actions"><button id="checkoutBtn" class="btn btn-primary" type="submit" form="onlineOrderForm">Proceed to payment</button></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+</body>
+</html>

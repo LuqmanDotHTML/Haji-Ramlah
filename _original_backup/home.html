@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Haji Ramlah</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="brand" href="index.html">Haji Ramlah</a>
+    <button class="burger" type="button" aria-label="Open menu">☰</button>
+    <nav class="nav-links">
+      <a href="home.html" class="active">Home</a>
+      <a href="menu.html">Menu Preview</a>
+      <a href="order.html">Online Order</a>
+      <a href="booking.html">Booking</a>
+      <a href="my-bookings.html">My Bookings</a>
+      <a href="faq.html">FAQ</a>
+      <a href="admin-login.html">Admin</a>
+    </nav>
+  </header>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu Preview</a>
+    <a href="booking.html">Booking</a>
+    <a href="my-bookings.html">My Bookings</a>
+    <a href="faq.html">FAQ</a>
+    <a href="admin-login.html">Admin</a>
+  </nav>
+
+  <main>
+    <section class="hero hero-home">
+      <div class="hero-bg-symbol">🍽️</div>
+      <p class="eyebrow">Restaurant Table Booking System</p>
+      <h1>Reserve your table. Enjoy the food. Feel the vibe.</h1>
+      <p class="hero-text">A premium black and yellow booking prototype built for Haji Ramlah, with real insert, update, delete, search, calculation, graph, print/PDF and email-style confirmation features.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="booking.html">Book Table</a>
+        <a class="btn btn-outline" href="order.html">Order Online</a>
+        <a class="btn btn-ghost" href="system.html">System Demo</a>
+      </div>
+      <div class="hero-status-card">
+        <span data-opening-label>Today status</span>
+        <strong data-restaurant-status>Checking...</strong>
+        <small data-restaurant-time>Loading Malaysia time...</small>
+      </div>
+    </section>
+
+    <section class="epic-menu-cta section-pad">
+      <div class="epic-card">
+        <div class="epic-orbit"></div>
+        <div class="epic-copy">
+          <p class="eyebrow">Menu Preview</p>
+          <h2>Hungry first? Browse the signature dishes before booking.</h2>
+          <p>Customers can view foods, prices and categories first, or continue to the new Online Order page to add items to cart and pay with demo payment.</p>
+          <div class="hero-actions mini-actions"><a class="btn btn-primary" href="menu.html">Open Menu Preview</a><a class="btn btn-outline" href="order.html">Order Food Online</a></div>
+        </div>
+        <div class="food-wheel" aria-hidden="true">
+          <span>🍛</span><span>🍗</span><span>🍜</span><span>🥤</span><span>🍰</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="section-heading">
+        <p class="eyebrow">Rubric ready system</p>
+        <h2>Built to score the System section.</h2>
+        <p>The project includes consistent UI, CRUD, search/list, PDF/print, email draft, graph, login security, error checking, database-style local storage, and a booking calculation module.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon">➕</span>
+          <h3>Insert Booking / Order</h3>
+          <p>Customers can create a table booking or insert an online food order with validated details and generated ID.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">✏️</span>
+          <h3>Update / Delete</h3>
+          <p>Bookings can be updated or cancelled from the My Bookings page and managed by admin.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">🔎</span>
+          <h3>Search / List</h3>
+          <p>Menu and bookings can be searched, filtered, and displayed clearly in list format.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">📊</span>
+          <h3>Graph / PDF / Email</h3>
+          <p>Admin dashboard includes analytics graph, order revenue, print-to-PDF report, CSV export, and email draft.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-strip">
+      <p>Ready to demonstrate the full system?</p>
+      <div>
+        <a class="btn btn-primary" href="booking.html">Create Booking</a>
+        <a class="btn btn-outline" href="admin-login.html">Admin Login</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Haji Ramlah Table Booking System · Prototype for ISP250/ITS332</p>
+  </footer>
+</body>
+</html>

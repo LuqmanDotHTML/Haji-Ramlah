@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu Preview | Haji Ramlah</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="menu">
+  <header class="site-header">
+    <a class="brand" href="index.html">Haji Ramlah</a>
+    <button class="burger" type="button" aria-label="Open menu">☰</button>
+    <nav class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="menu.html" class="active">Menu Preview</a>
+      <a href="order.html">Online Order</a>
+      <a href="booking.html">Booking</a>
+      <a href="my-bookings.html">My Bookings</a>
+      <a href="faq.html">FAQ</a>
+      <a href="admin-login.html">Admin</a>
+    </nav>
+  </header>
+  <nav class="mobile-nav"><a href="home.html">Home</a><a href="menu.html">Menu Preview</a><a href="order.html">Online Order</a><a href="booking.html">Booking</a><a href="my-bookings.html">My Bookings</a><a href="faq.html">FAQ</a><a href="admin-login.html">Admin</a></nav>
+
+  <main class="page-shell">
+    <a class="back-button" href="home.html">← Back</a>
+    <section class="page-hero compact-hero">
+      <p class="eyebrow">Menu Preview</p>
+      <h1>View our bistro and mamak menu.</h1>
+      <p>This page is for browsing. Customers can continue to online ordering or table booking. Prices are adjusted to match a casual bistro/mamak concept instead of an expensive restaurant.</p>
+    </section>
+
+    <section class="toolbar glass-panel">
+      <label>
+        Search menu
+        <input id="menuSearch" class="input" type="search" placeholder="Search roti, nasi, teh ais..." />
+      </label>
+      <label>
+        Category
+        <select id="menuCategory" class="input">
+          <option value="all">All Categories</option>
+          <option value="Roti">Roti</option>
+          <option value="Rice">Rice</option>
+          <option value="Noodles">Noodles</option>
+          <option value="Set Meal">Set Meal</option>
+          <option value="Soup">Soup</option>
+          <option value="Western">Western</option>
+          <option value="Snacks">Snacks</option>
+          <option value="Dessert">Dessert</option>
+          <option value="Drinks">Drinks</option>
+        </select>
+      </label>
+      <a class="btn btn-primary" href="order.html">Order Online</a>
+      <a class="btn btn-outline" href="booking.html">Continue Booking</a>
+    </section>
+
+
+    <section id="adminMenuManager" class="admin-menu-manager glass-panel hidden">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Admin Menu Control</p>
+          <h2>Add new menu item</h2>
+          <p class="muted">Only admin accounts can see this form. Added food will appear in Menu Preview and Online Order.</p>
+        </div>
+      </div>
+
+      <form id="addMenuForm" class="admin-menu-form">
+        <label>
+          Food name
+          <input id="newMenuName" class="input" type="text" placeholder="Example: Roti Banjir Special" required />
+        </label>
+
+        <label>
+          Category
+          <select id="newMenuCategory" class="input" required>
+            <option value="">Choose category</option>
+            <option value="Roti">Roti</option>
+            <option value="Rice">Rice</option>
+            <option value="Noodles">Noodles</option>
+            <option value="Set Meal">Set Meal</option>
+            <option value="Soup">Soup</option>
+            <option value="Western">Western</option>
+            <option value="Snacks">Snacks</option>
+            <option value="Dessert">Dessert</option>
+            <option value="Drinks">Drinks</option>
+            <option value="Other">Other</option>
+          </select>
+        </label>
+
+        <label>
+          Price (RM)
+          <input id="newMenuPrice" class="input" type="number" min="0.50" step="0.10" placeholder="Example: 4.50" required />
+        </label>
+
+        <label>
+          Emoji / icon
+          <input id="newMenuEmoji" class="input" type="text" maxlength="4" placeholder="Example: 🍛" />
+        </label>
+
+        <label class="full">
+          Description
+          <textarea id="newMenuDesc" class="input" rows="3" placeholder="Short description that matches the menu style..." required></textarea>
+        </label>
+
+        <label class="checkbox-line full">
+          <input id="newMenuAvailable" type="checkbox" checked />
+          Available for online order
+        </label>
+
+        <button class="btn btn-primary" type="submit">Add Menu Item</button>
+        <p id="addMenuMsg" class="form-message full"></p>
+      </form>
+    </section>
+
+    <section id="menuList" class="menu-grid" aria-live="polite"></section>
+  </main>
+</body>
+</html>

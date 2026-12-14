@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome | Haji Ramlah</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/db.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body data-page="welcome">
+  <header class="site-header" id="siteHeader"></header>
+
+  <main class="narrow center">
+    <div class="intro">
+      <p class="eyebrow">Welcome to</p>
+      <h1>Haji Ramlah</h1>
+      <p class="lead">Order as a guest, or create an account to save your details, get your student discount faster and keep track of your bookings.</p>
+    </div>
+
+    <div class="choice-grid">
+      <a class="card choice" href="order.html?guest=true">
+        <span class="icon-tile" aria-hidden="true">🛒</span>
+        <h2>Order as guest</h2>
+        <p>No account needed. You can still enter your Student ID for a discount at checkout.</p>
+        <span class="more">Start ordering →</span>
+      </a>
+      <a class="card choice" href="register.html">
+        <span class="icon-tile" aria-hidden="true">👤</span>
+        <h2>Create an account</h2>
+        <p>Register once and your name, phone, email and Student ID fill in automatically.</p>
+        <span class="more">Register →</span>
+      </a>
+    </div>
+
+    <div class="btn-row center">
+      <a class="btn btn-outline" href="login.html">I already have an account</a>
+      <a class="btn btn-soft" href="home.html">Browse the website</a>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+</body>
+</html>

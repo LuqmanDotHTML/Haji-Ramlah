@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Haji Ramlah</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="login">
+  <header class="site-header">
+    <a class="brand" href="index.html">Haji Ramlah</a>
+    <button class="burger" type="button" aria-label="Open menu">☰</button>
+    <nav class="nav-links"></nav>
+  </header>
+  <nav class="mobile-nav"></nav>
+
+  <main class="auth-page">
+    <section class="auth-card glass-panel">
+      <p class="eyebrow">Account Access</p>
+      <h1>Login</h1>
+      <p class="muted">Login as a customer to order food and make bookings. Admin access is detected automatically when the registered admin email is used.</p>
+      <form id="loginForm" class="auth-form">
+        <label>Email / Phone
+          <input id="loginUsername" class="input" type="text" autocomplete="username" required placeholder="example@email.com" />
+        </label>
+        <label>Password
+          <input id="loginPassword" class="input" type="password" autocomplete="current-password" required placeholder="Enter password" />
+        </label>
+        <button class="btn btn-primary full-btn" type="submit">Login</button>
+      </form>
+      <p class="demo-login">Admin account: <strong>luqman@gmail.com</strong> / <strong>luqadminhr</strong></p>
+      <p class="auth-links">No account yet? <a href="register.html">Create user account</a></p>
+      <p id="loginMessage" class="form-message"></p>
+    </section>
+  </main>
+</body>
+</html>
